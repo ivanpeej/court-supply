@@ -44,19 +44,21 @@ npm run lint
 
 ## Screenshots
 
-<!-- Replace these placeholders with the final screenshots before submission. Confirm rights to publicly reproduce any third-party photography shown. -->
-
 ### Product Listing
 
-<!-- ![Product listing](screenshots/product-listing.png) -->
+![Product Listing](screenshots/product-listing.png)
 
 ### Product Detail
 
-<!-- ![Product detail](screenshots/product-detail.png) -->
+![Product Detail](screenshots/product-detail.png)
 
 ### Cart (Shopping Bag)
 
-<!-- ![Shopping bag](screenshots/cart.png) -->
+![Shopping Bag](screenshots/cart.png)
+
+### Mobile Storefront
+
+![Mobile Storefront](screenshots/mobile-listing.png)
 
 ## Academic Disclaimer and Image Credits
 
