@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Ball placeholder">
+  <rect width="400" height="400" fill="#c5dda7"/>
+  <circle cx="200" cy="200" r="92" fill="#182820"/>
+  <circle cx="168" cy="168" r="10" fill="#c5dda7"/>
+  <circle cx="214" cy="154" r="10" fill="#c5dda7"/>
+  <circle cx="248" cy="186" r="10" fill="#c5dda7"/>
+  <circle cx="236" cy="228" r="10" fill="#c5dda7"/>
+  <circle cx="192" cy="240" r="10" fill="#c5dda7"/>
+  <circle cx="156" cy="210" r="10" fill="#c5dda7"/>
+  <circle cx="200" cy="196" r="10" fill="#c5dda7"/>
+</svg>
