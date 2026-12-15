@@ -66,4 +66,8 @@ Court Supply is an independent academic demonstration, not an operational e-comm
 
 See [Product Sources](PRODUCT_SOURCES.md) and [Image Credits](IMAGE_CREDITS.md) for the catalog references and photograph source records. Public redistribution rights for the third-party product photographs have not been established; attribution is not a substitute for permission.
 
-<!-- Once deployed and verified, add a 'Live Demo' section with the actual Vercel URL. -->
+## Live Demo
+
+[Court Supply — Live Website](https://court-supply.vercel.app)
+
+Deployed on Vercel. Access is restricted through Vercel Authentication for academic review.
