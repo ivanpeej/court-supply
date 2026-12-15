@@ -70,4 +70,4 @@ See [Product Sources](PRODUCT_SOURCES.md) and [Image Credits](IMAGE_CREDITS.md) 
 
 [Court Supply — Live Website](https://court-supply.vercel.app)
 
-Deployed on Vercel. Access is restricted through Vercel Authentication for academic review.
+Deployed on Vercel and publicly accessible for academic review.
